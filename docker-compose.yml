@@ -1,0 +1,24 @@
+services:
+  server:
+    build: ./server
+    # Port 5000 is NOT published to the host.
+    # The server is reachable ONLY from within the Docker Compose network,
+    # proving true container-to-container communication.
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/status"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  client:
+    build: ./client
+    ports:
+      - "6080:8080"      # noVNC web viewer (host       http://localhost:6080/vnc.html?resize=scale&autoconnect=true&reconnect=true → container 8080)
+    depends_on:
+      server:
+        condition: service_healthy
+    environment:
+      - DISPLAY_WIDTH=1280
+      - DISPLAY_HEIGHT=800
+      - RUN_XTERM=no

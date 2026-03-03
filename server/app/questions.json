@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "What planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "correct_answer": "Mars"
+  },
+  {
+    "id": 2,
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "correct_answer": "Pacific Ocean"
+  },
+  {
+    "id": 3,
+    "question": "In which year did the Titanic sink?",
+    "options": ["1905", "1912", "1920", "1898"],
+    "correct_answer": "1912"
+  },
+  {
+    "id": 4,
+    "question": "What element does 'O' represent on the periodic table?",
+    "options": ["Gold", "Osmium", "Oxygen", "Oganesson"],
+    "correct_answer": "Oxygen"
+  },
+  {
+    "id": 5,
+    "question": "Which country is home to the kangaroo?",
+    "options": ["New Zealand", "South Africa", "Australia", "India"],
+    "correct_answer": "Australia"
+  },
+  {
+    "id": 6,
+    "question": "How many continents are there?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": "7"
+  },
+  {
+    "id": 7,
+    "question": "What is the hardest natural substance on Earth?",
+    "options": ["Gold", "Iron", "Diamond", "Quartz"],
+    "correct_answer": "Diamond"
+  },
+  {
+    "id": 8,
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+    "correct_answer": "William Shakespeare"
+  },
+  {
+    "id": 9,
+    "question": "What gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "correct_answer": "Carbon Dioxide"
+  },
+  {
+    "id": 10,
+    "question": "What is the smallest prime number?",
+    "options": ["0", "1", "2", "3"],
+    "correct_answer": "2"
+  },
+  {
+    "id": 11,
+    "question": "Which organ pumps blood through the human body?",
+    "options": ["Liver", "Brain", "Heart", "Lungs"],
+    "correct_answer": "Heart"
+  },
+  {
+    "id": 12,
+    "question": "What is the boiling point of water in Celsius?",
+    "options": ["90", "100", "110", "212"],
+    "correct_answer": "100"
+  },
+  {
+    "id": 13,
+    "question": "Which language has the most native speakers worldwide?",
+    "options": ["English", "Spanish", "Hindi", "Mandarin Chinese"],
+    "correct_answer": "Mandarin Chinese"
+  },
+  {
+    "id": 14,
+    "question": "What is the capital of Japan?",
+    "options": ["Osaka", "Kyoto", "Tokyo", "Hiroshima"],
+    "correct_answer": "Tokyo"
+  },
+  {
+    "id": 15,
+    "question": "How many sides does a hexagon have?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": "6"
+  }
+]
